@@ -1,7 +1,11 @@
-const GREETING = 'Hello world!';
+const GREETINGS = [
+    "Hello",
+    "Remeber to add",
+    "Complete the task"
+];
 
 module.exports = async (req, res) => {
     res.send({
-        greeting: GREETING,
+        greeting: GREETINGS[ Math.floor( Math.random() * GREETINGS.length )],
     });
 };
